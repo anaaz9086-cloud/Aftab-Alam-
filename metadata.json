@@ -1,0 +1,6 @@
+{
+  "name": "Karna Coaching Center",
+  "description": "Leading coaching institute in Ekma, Bihar, founded by Er. Ratnesh Kumar. Specialist in BSEB Class 12 and all subjects with 8+ years of experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
